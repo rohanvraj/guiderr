@@ -48,7 +48,7 @@ In the 2026 Indian market, it is common to see people impressed by companies tha
 
 ***
 
-## **3. The 'Leaky Roof' Situation for Asset-Heavy Compan**
+## **3. The 'Leaky Roof' Situation for Asset-Heavy Company**
 
 **The Concept:** Reported "Net Profit" may not always reflect the full reality of a business. Real wealth is measured by what the owner can actually take home after fixing the "Leaky Roof."
 
