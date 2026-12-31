@@ -24,7 +24,7 @@ export default async (request: Request, context: Context) => {
   const description =
     "Plain-English investing articles on capital allocation, ROE, retained earnings, growth quality, and real returns. By Rohan Raj.";
   const image =
-    "https://res.cloudinary.com/YOUR_CLOUD_NAME/image/upload/w_1200,h_630,c_pad,b_rgb:f8f7f4,f_jpg,q_auto:eco/YOUR_IMAGE_ID.jpg";
+    "https://res.cloudinary.com/dhzxdbo8q/image/upload/w_1200,h_630,c_pad,b_rgb:f8f7f4,f_jpg,q_auto:eco/watermarked_img_5875853678167404832_heyjwj.jpg";
 
   html = html
     .replace(
