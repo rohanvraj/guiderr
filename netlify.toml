@@ -48,3 +48,12 @@
   for = "/*.html"
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
+
+# ─── Open Graph / LinkedIn preview tags for /investing ──────────────────────
+[[edge_functions]]
+  path = "/investing"
+  function = "og-investing"
+
+[[edge_functions]]
+  path = "/investing/*"
+  function = "og-investing"
